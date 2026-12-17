@@ -2,6 +2,11 @@
 
 A webcam hand-tracking visual and sound playground. Your hands drive particle and physics "worlds" — galaxies, lightning, magic-wand trails, water ripples — while a built-in synthesizer turns movement into sound.
 
+
+## Screenshots
+
+![Aether - glow effects preview](docs/screenshots/effects.png)
+
 ## Features
 
 - **Hand tracking** — MediaPipe hand landmarks from the webcam drive every effect
