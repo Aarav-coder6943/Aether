@@ -51,3 +51,7 @@ effects/
 
 - Requires a webcam; good lighting improves hand-tracking stability.
 - Audio output requires a working sound device.
+
+---
+
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
